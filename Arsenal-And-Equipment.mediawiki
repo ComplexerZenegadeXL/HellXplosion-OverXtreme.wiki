@@ -1,0 +1,169 @@
+{| class="wikitable" 
+|-
+! Slot 1
+! Slot 2
+! Slot 3
+! Slot 4
+! Slot 5
+! Slot 6
+! Slot 7
+! Slot 8
+! Slot 9
+! Slot 0
+|-
+| Fists
+| Pistol(+Deagle Upgrade)
+| Rapid Shotgun(+Hackroid)
+| Assault Rifle(+Burst Upgrade)
+| Rocket Launcher+Rapid
+| Plasma Rifle(+Upgrade)
+| BFG9K
+| Hell Staff
+| Cyberdemon Launcher
+| Unmaker
+|-
+| Chainsaw
+| Plasma Blaster
+| Combat Shotgun
+| Submachine Gun
+| Grenade Launcher
+| Freezer Rifle
+| BFG2704
+| Fantasy Staff
+| SpiderMastermind Chaingun
+| Nemesis Unmaker
+|-
+| Laser Sword
+| Demon Tech Pistol
+| Shotgun
+| MP-40
+| Mancubi Cannons
+| Tech Vulcan
+| BFG10K+D-Tech
+| Occult SpellBook
+| Mancubus Flamethrower
+| Paingiver
+|-
+| Marauder Axe
+| Revolver(+Upgrade)
+| Assault Shotgun(+Legendary To Vexed)
+| Minigun(+Triple R Upgrade),Improved
+| M79 Launcher+Thumper
+| Karasawa
+| BFG15K
+| Flamethrower
+| Ripper Chaingun
+| Armageddon Cannon
+|-
+| Sentinel Hammer
+| Legendary To Vexed Revolver
+| Double Barrel Shotgun(+L To V,)
+| Nailgun
+| Homing Launcher
+| Plasma Repeater
+| HellStorm BFG
+| Pyro Cannon
+| Gauss Cannon
+| Plasma Super Shotgun
+|-
+| Legendary To Vexed Chainsaw
+| Scoped Mauser c96
+| Quad Barrel Shotgun(+L To V)
+| Explosive Rifle(+Upgrade),Minigun
+| Prox Launcher
+| Railgun+D-Tech+Explosive
+| Devastator
+| Black Hole Generator
+| Doom 3 Shotgun
+| Fastest Hexa-Shotgun
+|-
+| Legendary C4
+| Mateba Revolver
+| Hexa Barrel Shotgun
+| Sniper Rifle
+| Hellfire R Launcher
+| Tech Ripper And Tech Blaster
+| Freezer BFG
+| Cynetic Stryker Cannon
+| Marauder Shotgun
+| Fastest BFG10K
+|-
+| Vexed Nemesis Hammer
+| Butcher Gun
+| Plasma Shotgun(+Upgrade)
+| D-Tech Minigun
+| Heavy M Launcher(+Upgrade)
+| Ballistas
+| D-BFG
+| Big Lightning Gun
+| Impactor Gauntlet
+| Football Nuke
+|-
+| Crucible Sword
+| Cosmifernix Pistol
+| Explosive Shotgun
+| Legendary AK-47
+| Bazooka
+| D-Tech Rifle
+| BFG 3500
+| Stingray
+| Devastator
+| Zamasu Plasmatic Cannon
+|-
+| Combat Knife
+| Explosive Pistol (Based On Balrog-1,NZ)
+| Flak Cannon
+| Legendary To Vexed LMG
+| EFG 9000
+| Petrovec
+| L  BFG10K
+| Legendary Fusion Cannon
+| Calamity Blade
+| TL Railgun
+|-
+| Katana
+| Scoped Revolver
+| Explosive Super Shotgun,Deathwalker
+| MG-42
+| L To V Mancubi Cannons
+| L To V Railgun
+| L To V BFG
+| Arch-Vile Staff
+| Grabber
+| RTL BFG10K
+|-
+| Flail
+| Dual L & E Revolver
+| Explosive Quad Shotgun
+| Heavy Machine Gun
+| L To V Plasma Cannon
+| L To V Plasma Rifle
+| L To V Devastator
+| Hydro Rifle
+| Paladin Shield
+| TL Ion Striker
+|-
+| Dreadmace
+| Mare's Leg
+| D-Tech Shotgun
+| Cosmifernix PP-19Bizon
+| Autocannon
+| Deathwind
+| Cosmifernix BFG
+| Acid Melter
+| Violator (RO)
+| TL Pulverizer
+|-
+| Omega Crowbar
+| Eternal Pistol
+| L To V Assault Shotgun
+| Scoped FN Scar
+| ChinaLake
+| Electricity Rifle
+| Rock Boulder Launcher
+| Warpscourge
+| Vindicator (RO)
+| HellEnder,Uncreator
+|}
+
+*There Are Over (Currently) 180+ Weapons,Ongoing Updates Will Implement More Weapons Overtime To Keep The Gameplay And Battles More Intense And Balanced
