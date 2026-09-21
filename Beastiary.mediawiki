@@ -1,0 +1,36 @@
+*Following Monsters Are Listed,Keep In Mind Several Monsters Aren't Easy To Beat And You Have To Become Stronger In Order To Defeat Them:
+
+{| class="wikitable" 
+|-
+! Realm667
+! CF(Cluster****
+! Touhou
+|-
+| ID Software Monsters
+| God Complex
+| Wolfenstein
+|-
+| Nexus Infinity
+| Divine Infinity
+| Doom RPG
+|-
+| Infinity Gods
+| Doom64
+| Doom 4 (Cancelled)
+|-
+| Tournament
+| Legacy Of Rust
+| Wolfenstein RPG
+|-
+| Original Monsters From Scratch
+| 2016
+| Randomons
+|-
+| Project Complexity
+| Eternal
+| Legendary To Zamasu
+|-
+| Dusted Pandemonium
+| Dark Ages
+| Cosmifernix (New Tier After Zamasu)
+|}
