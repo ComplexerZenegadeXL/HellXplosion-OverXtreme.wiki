@@ -1,0 +1,22 @@
+Currently The Mod Features The Supported Weapons From The Following Mods,Ranging From Slot 1 To 0 And Also Includes Upgrades For Several Weapons:
+
+{| class="wikitable" 
+|-
+! style="text-align:center;" | Nexus Infinity
+! Project Complexity
+! Realm667
+! Legendary To Zamasu
+! Complex Doom Tournament
+|-
+| CF(Cluster****)
+| Doom 2016,Eternal,Dark Ages Weapons
+| Russian Overkill
+| Cosmifernix Weapons
+| Other Complex Doom Related Mods
+|-
+| Divine Infinity
+| Nexus Infinity Gods
+| Original Weapons From Scratch
+| Dusted Pandemonium
+| Other Doom Weapon Mods
+|}
