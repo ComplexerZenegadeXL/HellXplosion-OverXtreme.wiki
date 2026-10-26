@@ -1,36 +1,29 @@
-*Following Monsters Are Listed,Keep In Mind Several Monsters Aren't Easy To Beat And You Have To Become Stronger In Order To Defeat Them:
+*The Following Monsters Are Listed According To The Sin Codex,Keep In Mind Several Monsters Aren't Easy To Beat And You Need Stronger Arsennal And Skills In Order To Defeat Them:
 
-{| class="wikitable" 
+{| class="wikitable"
 |-
 ! Realm667
-! CF(Cluster****
-! Touhou
+! ID Software Monsters
+! Canon Doom Monsters
+! Original Monsters
 |-
-| ID Software Monsters
-| God Complex
-| Wolfenstein
-|-
-| Nexus Infinity
-| Divine Infinity
-| Doom RPG
-|-
-| Infinity Gods
-| Doom64
+| Doom Style
 | Doom 4 (Cancelled)
+| Bosses (Dark Lord,Maledict,Etc.)
+| Melee Type
 |-
-| Tournament
-| Legacy Of Rust
-| Wolfenstein RPG
+| Hexen Heretic Style
+| Quake
+| Revamped IOS Boss
+| Cosmic Type
 |-
-| Original Monsters From Scratch
-| 2016
-| Randomons
+| Strife Style
+| 2016,Eternal And Dark Ages
+| RPG Monsters
+| Volcano Type
 |-
-| Project Complexity
-| Eternal
-| Legendary To Zamasu
-|-
-| Dusted Pandemonium
-| Dark Ages
-| Other Mods
+| Other Style
+| Wolfenstein
+| D64 Monsters
+| Bloodmare Type
 |}
