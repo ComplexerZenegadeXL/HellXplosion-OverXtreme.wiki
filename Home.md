@@ -4,8 +4,7 @@ HellXplosion-OverXtreme Wiki
 
 ***
 
-HellXplosion OverXtreme Is A Doom Mod(Originally Started As Variant Of Complex Doom By Daedalus)That Started Development Since September 2026 With The Purpose Of Being A Fusion Of Guncaster,Popular Doom Mods,Complex Doom Variants And Etc.,While Officially The First Project Of ComplexerZenegadeXL,This Mod Plans To Include More Enemies),Huge Weapon Roster,New OG Monsters From Scratch,Vehicles(Based On Complex Invasion),New Content Exclusively Made For It And So On...This Mod Will Have No Plans Of Being Abandoned Whether By The Devs,The Director Or The People Involved,More Addons Will Be Made For The Mod For Generations To Come And Thus The Mod Will Be Eternal!.
+HellXplosion OverXtreme is a fork of Nexus Infinity that started development since September 2026, aiming to be a unofficial extension of nexus infinity along with infinity gods and to be a collection of more complex Doom variants. While it is officially the first project of ComplexerZenegadeXL, this mod intends to include additional enemies, a large roster of weapons, new original monsters developed from scratch, vehicles borrowed from Complex Invasion, exclusive new content, and more. This mod has no plans to be abandoned by the developers, the director, or anyone involved, and more add-ons will be created for future generations.
 
-* This Mod Requires UZDOOM 5.0 Or Higher,LZDoom Or ZDL If Playing With Addons.
-* Feel Free To Make Forks As Far As Im Credited.
-* Blender,BForartists,Paint,Krita,SLADE,And Other Programs Are All Welcome!
+* Feel free to create continuations as long as proper credit is given.
+* Blender, BForartists, Paint, Krita, SLADE, and other programs are all welcome.
